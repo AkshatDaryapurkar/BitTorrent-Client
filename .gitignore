@@ -1,0 +1,45 @@
+# Compiled class files
+*.class
+
+# Log files
+*.log
+
+# Project-specific state files
+*.state
+.grand-theft-auto-v-retail-pc_20220422.state
+
+# Executables
+# (Keeping .bat and .sh as they are source-controlled launchers)
+
+# Package Files
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Virtual Machine temp files
+*.tmp
+
+# Operating System Files
+Thumbs.db
+.DS_Store
+
+# IDE Specific
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# Build artifacts
+target/
+bin/
+out/
+
+# Downloads/Torrents data
+downloads/
+pieces/
+*.torrent.part
